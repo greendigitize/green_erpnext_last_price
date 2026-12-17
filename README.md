@@ -37,8 +37,8 @@ ERPNext keeps one global *Last Purchase Rate* per item and has no *Last Selling 
 ```bash
 cd ~/frappe-bench
 bench get-app https://github.com/greendigitize/green_erpnext_last_price.git
-bench --site your-site install-app green_erpnext_last_price
-bench build --app green_erpnext_last_price
+bench --site your-site-name install-app green_erpnext_last_price
+bench --site your-site-name migrate
 bench restart
 ```
 
